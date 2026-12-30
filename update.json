@@ -1,7 +1,7 @@
 {
-  "version": 14,
-  "apk": "https://namh38873-code.github.io/ma-vuc-chien-ky/MaVucChienKy.apk?v=14",
+  "version": 15,
+  "apk": "https://namh38873-code.github.io/ma-vuc-chien-ky/MaVucChienKy.apk?v=15",
   "size": 39228747,
-  "sha256": "955e5f76414eda5d93aca3106b2b6e5d0eaebe35f54668d40f3005827606805f",
-  "notes": "Sua vang loading global data: tra lib ve v10, an nut chet bang uiform, banner/Remove ADS trong suot"
+  "sha256": "2207fb2e81bd37f775f80ea1fa4e07f6fe287a3e1be9901d501fee391f8eb86d",
+  "notes": "Xoa luong quang cao, khong con bao load quang cao"
 }
