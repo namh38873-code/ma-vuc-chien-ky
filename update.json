@@ -1,7 +1,7 @@
 {
-  "version": 15,
-  "apk": "https://namh38873-code.github.io/ma-vuc-chien-ky/MaVucChienKy.apk?v=15",
+  "version": 16,
+  "apk": "https://namh38873-code.github.io/ma-vuc-chien-ky/MaVucChienKy.apk?v=16",
   "size": 39228747,
-  "sha256": "2207fb2e81bd37f775f80ea1fa4e07f6fe287a3e1be9901d501fee391f8eb86d",
-  "notes": "Xoa luong quang cao, khong con bao load quang cao"
+  "sha256": "87e8931508ab782f2ba3f3aa6f8f8077f8c1c976a3ef3a267c3a645e601f4c9d",
+  "notes": "Sua vang v15, tra classes.dex ve v14 chay duoc"
 }
